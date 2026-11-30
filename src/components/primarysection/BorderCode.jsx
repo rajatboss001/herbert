@@ -16,7 +16,7 @@ const BorderCode = () => {
               />
             </div>
             <div className="flex flex-col max-w-118.25">
-              <h2 className="mb-4 font-semibold text-5xl text-rich-black leading-119">
+              <h2 className="mb-4 font-semibold text-5xl max-sm:text-2xl max-md:text-3xl max-lg:text-4xl text-rich-black leading-119">
                Schengen Borders <span className="text-orange-red">Code</span>
               </h2>
 
