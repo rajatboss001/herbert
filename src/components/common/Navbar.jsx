@@ -1,14 +1,11 @@
-
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-
-import logo from "../../assets/images/svg/logo.svg";
 import { navData } from "../../utils/helper";
+import logo from "../../assets/images/svg/logo.svg";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Active link styling
   const getNavClass = ({ isActive }) =>
   `relative block text-base leading-[1.5] transition-all duration-300
   after:absolute after:-bottom-1 after:left-1/2
@@ -22,24 +19,19 @@ const Navbar = () => {
   }`;
 
   return (
-    <header className="relative z-50 py-5.75">
-      <nav className="mx-auto max-w-295">
-
-        {/* TOP NAV */}
+    <header className="relative z-50 py-5.75 max-sm:py-3.5">
+      <nav className="mx-auto max-w-297 px-6">
         <div className="flex items-center justify-between">
-
-          {/* LOGO */}
           <NavLink to="/" onClick={() => setMenuOpen(false)}>
             <img
               width={180}
               height={54}
               src={logo}
-              alt="Herbert logo"
-              className="h-auto w-45 max-sm:w-30.5"
+              alt="SITE_LOGO"
+              className="h-auto w-45 max-sm:max-w-29.25"
             />
           </NavLink>
 
-          {/* DESKTOP NAV */}
           <div className="mt-4.5 hidden lg:block">
             <ul className="flex gap-11">
               {navData.map((item) => (
@@ -56,7 +48,6 @@ const Navbar = () => {
             </ul>
           </div>
 
-          {/* MOBILE MENU BUTTON */}
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
@@ -96,17 +87,16 @@ const Navbar = () => {
                 fill="#010101"
               />
             </svg>
+
           </button>
         </div>
 
-        {/* MOBILE MENU */}
         <div
           className={`fixed top-0 right-0 z-50 min-h-screen w-full bg-white transition-transform duration-500 ease-in-out lg:hidden ${
             menuOpen ? "translate-x-0" : "translate-x-full"
           }`}
         >
 
-          {/* MOBILE HEADER */}
           <div className="flex items-center justify-between px-6 py-3.5">
 
             <NavLink to="/" onClick={() => setMenuOpen(false)}>
@@ -119,7 +109,6 @@ const Navbar = () => {
               />
             </NavLink>
 
-            {/* CLOSE BUTTON */}
             <button
               type="button"
               onClick={() => setMenuOpen(false)}
@@ -144,7 +133,6 @@ const Navbar = () => {
             </button>
           </div>
 
-          {/* MOBILE LINKS */}
           <ul className="mt-11 px-5">
             {navData.map((item) => (
               <li
@@ -173,7 +161,6 @@ const Navbar = () => {
             ))}
           </ul>
 
-          {/* CTA */}
           <div className="px-6">
             <button
               type="button"

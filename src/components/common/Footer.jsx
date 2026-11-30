@@ -5,11 +5,11 @@ const Footer = () => {
 
   return (
     <footer className="bg-warm-ivory">
-      <div className="footer-container pt-53 max-w-295 px-5 mx-auto pb-12.5">
+      <div className="footer-container pt-53 max-sm:pt-57 max-w-295 px-5 mx-auto pb-12.5 max-sm:pb-10.5">
         <div className="footer-row flex justify-between gap-x-10 gap-y-10 max-lg:flex-wrap">
           <div className="left max-w-103">
             <a href="#">
-              <img width={326} height={98} src={logo} alt="logo" />
+              <img width={326} height={98} className="max-sm:max-w-52.5 max-sm:min-h-16" src={logo} alt="LOGO" />
             </a>
             <p className="font-normal text-base font-lato text-charcoal mt-3.75">
               Lorem ipsum dolor sit amet consectetur. Fusce tortor etiam vitae
@@ -17,7 +17,7 @@ const Footer = () => {
               lectus auctor.
             </p>
           </div>
-          <div className="right max-w-129.5 flex justify-between mt-4 w-full max-sm:flex-wrap">
+          <div className="right max-w-129.5 flex justify-between mt-4 w-full max-sm:flex-wrap max-sm:max-w-72.75">
             <div>
               <h4 className="font-medium font-lato text-base text-dark mb-4">
                 Quick Links
@@ -89,7 +89,7 @@ const Footer = () => {
               </ul>
             </div>
             <div>
-              <h4 className="font-medium font-lato text-base text-dark mb-4">
+              <h4 className="font-medium font-lato text-base text-dark mb-4 max-sm:mt-8">
                 Follow Us
               </h4>
               <div className="gap-3 flex">

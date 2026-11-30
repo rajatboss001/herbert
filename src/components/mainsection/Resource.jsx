@@ -4,12 +4,12 @@ import Change_Img from "../../assets/images/png/resource-change-img.png";
 const Resource = () => {
   return (
     <>
-      <section className="pt-35.25 pb-31.25">
+      <section className="pt-35.25 max-lg:pt-20 max-md:pt-16">
         <div className="mx-auto max-xl:px-6 max-w-360 w-full">
           <div className="flex items-center justify-between gap-10 ml-auto w-full max-w-322.5 flex-wrap max-lg:justify-start">
             <div className="flex flex-col">
               <div className=" flex flex-col max-w-118.25 mb-10.5 max-lg:max-w-full">
-                <h2 className="mb-4 font-semibold text-5xl text-rich-black leading-119">
+                <h2 className="mb-4 font-semibold font-rubik text-5xl max-md:text-4xl max-sm:text-2xl text-rich-black leading-119">
                   Team<span className="text-orange-red"> & </span>Resources
                 </h2>
                 <p className="font-lato max-w-118 text-charcoal text-base leading-163 max-lg:max-w-full">
